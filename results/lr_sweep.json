@@ -1,0 +1,63 @@
+{
+ "note": "Learning-rate selection on the validation subset (256 val prompts, greedy mean verifier reward at step 256), headroom base (epoch-2 SFT). Test tiers never used. Selected: DPO 2e-5, PPO 3e-4, GRPO 3e-4.",
+ "dpo": {
+  "beta=0.05, lr=2e-4": {
+   "val256_final": 0.16796875,
+   "val_em": 0.14701803051317613,
+   "kl": 130.4244384765625,
+   "heldout_implicit_acc": 0.9254508018493652
+  },
+  "beta=0.1, lr=2e-4": {
+   "val256_final": 0.24609375,
+   "val_em": 0.24410540915395285,
+   "kl": 47.77796936035156,
+   "heldout_implicit_acc": 0.9358530044555664
+  },
+  "beta=0.5, lr=2e-4": {
+   "val256_final": 0.6953125,
+   "val_em": 0.7115117891816921,
+   "kl": 3.589064836502075,
+   "heldout_implicit_acc": 0.9625520706176758
+  },
+  "beta=0.1, lr=2e-05": {
+   "val256_final": 0.78125,
+   "val_em": 0.8141470180305131,
+   "kl": 0.13295504450798035,
+   "chosen_logratio_end": 0.08687131106853485
+  },
+  "beta=0.1, lr=5e-05": {
+   "val256_final": 0.671875,
+   "val_em": 0.6768377253814147,
+   "kl": 3.421543836593628,
+   "chosen_logratio_end": -0.2701864242553711
+  }
+ },
+ "ppo": {
+  "lr=1e-4": {
+   "val256_final": 0.84765625,
+   "val_em": 0.8765603328710125,
+   "kl_end": 0.3820982277393341
+  },
+  "lr=3e-4": {
+   "val256_final": 0.86328125,
+   "val_em": 0.8890429958391124,
+   "kl_end": 0.5481414794921875
+  }
+ },
+ "grpo": {
+  "lr=1e-4": {
+   "val256_final": 0.94140625,
+   "val_em": 0.9486823855755895,
+   "kl_end": 0.531062662601471
+  },
+  "lr=3e-4": {
+   "val256_final": 0.953125,
+   "val_em": 0.9528432732316228,
+   "kl_end": 0.6374728083610535
+  }
+ },
+ "grpo_rm_lr1e-4_for_reference": {
+  "val_em": 0.8959778085991679,
+  "val_rm": 3.0248329639434814
+ }
+}

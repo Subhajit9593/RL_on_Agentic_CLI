@@ -1,0 +1,8 @@
+# Tested with Python 3.10, PyTorch 2.5.1 (CUDA 12), NumPy 2.2, Matplotlib 3.10, on one RTX A6000.
+torch>=2.1
+numpy
+matplotlib
+# notebook only
+nbformat
+nbconvert
+ipykernel

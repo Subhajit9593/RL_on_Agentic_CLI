@@ -1,0 +1,161 @@
+{
+  "universe_size": 19856,
+  "universe_per_template": {
+    "T1": 960,
+    "T2": 960,
+    "T3": 960,
+    "T4": 960,
+    "T5": 1120,
+    "T6": 1120,
+    "T7": 6720,
+    "T8": 6720,
+    "T9": 160,
+    "T10": 160,
+    "T11": 8,
+    "T12": 8
+  },
+  "held_out_templates": [
+    "T3",
+    "T9"
+  ],
+  "novel_values": {
+    "files": [
+      "notes.md",
+      "report.csv",
+      "data.log",
+      "app.txt"
+    ],
+    "dirs": [
+      "docs",
+      "backup"
+    ],
+    "ints": [
+      50
+    ]
+  },
+  "dropped_heldout_template_tuples_with_novel_slots": 544,
+  "pool_sizes": {
+    "train_pool": 5840,
+    "val_pool": 721,
+    "test_comb_pool": 747,
+    "v_slot_pool": 11428,
+    "v_temp_pool": 576
+  },
+  "split_rows": {
+    "train": 8000,
+    "val": 721,
+    "test_comb": 747,
+    "test_slot": 1000,
+    "test_temp": 576
+  },
+  "split_unique_prompts": {
+    "train": 5840,
+    "val": 721,
+    "test_comb": 747,
+    "test_slot": 1000,
+    "test_temp": 576
+  },
+  "split_unique_gold": {
+    "train": 5840,
+    "val": 721,
+    "test_comb": 747,
+    "test_slot": 1000,
+    "test_temp": 576
+  },
+  "train_unique_tuples": 5840,
+  "train_repetition_factor": 1.3699,
+  "val_note": "val pool has 721 tuples (< 1000); the whole pool is used",
+  "per_template_rows": {
+    "train": {
+      "T1": 507,
+      "T2": 509,
+      "T4": 550,
+      "T5": 536,
+      "T6": 550,
+      "T7": 2614,
+      "T8": 2612,
+      "T10": 105,
+      "T11": 8,
+      "T12": 9
+    },
+    "val": {
+      "T1": 52,
+      "T2": 48,
+      "T4": 41,
+      "T5": 36,
+      "T6": 48,
+      "T7": 245,
+      "T8": 234,
+      "T10": 16,
+      "T12": 1
+    },
+    "test_comb": {
+      "T1": 45,
+      "T2": 49,
+      "T4": 40,
+      "T5": 53,
+      "T6": 52,
+      "T7": 240,
+      "T8": 261,
+      "T10": 6,
+      "T11": 1
+    },
+    "test_slot": {
+      "T1": 38,
+      "T2": 50,
+      "T4": 44,
+      "T5": 48,
+      "T6": 53,
+      "T7": 380,
+      "T8": 383,
+      "T10": 4
+    },
+    "test_temp": {
+      "T3": 480,
+      "T9": 96
+    }
+  },
+  "pairs": {
+    "train": 8000,
+    "val": 2884,
+    "test_comb": 2988,
+    "test_slot": 4000,
+    "test_temp": 2304
+  },
+  "train_pair_op_counts": {
+    "M1": 2047,
+    "M2": 2039,
+    "M3": 1951,
+    "M4": 1963
+  },
+  "train_pair_fallbacks": 0,
+  "gold_overlap_with_train": {
+    "val": 0,
+    "test_comb": 0
+  },
+  "max_sequence_bytes": 108,
+  "assertions": {
+    "prompts(train) & prompts(val) empty": true,
+    "prompts(train) & prompts(test_comb) empty": true,
+    "prompts(train) & prompts(test_slot) empty": true,
+    "prompts(train) & prompts(test_temp) empty": true,
+    "prompts(val) & prompts(test_comb) empty": true,
+    "prompts(val) & prompts(test_slot) empty": true,
+    "prompts(val) & prompts(test_temp) empty": true,
+    "prompts(test_comb) & prompts(test_slot) empty": true,
+    "prompts(test_comb) & prompts(test_temp) empty": true,
+    "prompts(test_slot) & prompts(test_temp) empty": true,
+    "gold(train) & gold(test_slot) empty": true,
+    "gold(train) & gold(test_temp) empty": true,
+    "no novel slot value in train tuples": true,
+    "no novel token in train prompts/gold/y_w/y_l (= RL prompts)": true,
+    "no T3/T9 tuple in train": true,
+    "no T3/T9 tuple in val": true,
+    "no T3/T9 tuple in test_comb": true,
+    "no T3/T9 tuple in test_slot": true,
+    "test_temp uses train-vocabulary slots only": true,
+    "every sequence <= 128 bytes": true,
+    "verifier: gold scores +1 everywhere": true,
+    "verifier: M4 negatives score -1, M1-M3 score 0": true
+  }
+}
