@@ -149,7 +149,7 @@ clirl/
   evaluate.py, diagnostics.py   final evaluation on all tiers; DPO and reward-hacking analyses
   plots.py, safety_audit.py     figures; static check that nothing is ever executed
 run_all.py                      the whole pipeline
-rl_for_language.ipynb           top-to-bottom walkthrough with live checks (built by make_notebook.py)
+rl_for_language.ipynb           top-to-bottom walkthrough with live checks
 data/  checkpoints/  results/   generated corpus, weights (~40 MB: SFT, epoch-2 SFT, reward model + LoRA adapters), numbers, figures
 ```
 

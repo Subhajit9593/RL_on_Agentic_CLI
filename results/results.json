@@ -161,7 +161,7 @@
     }
   },
   "safety_audit": {
-    "files_scanned": 32,
+    "files_scanned": 31,
     "patterns": [
       "subprocess",
       "os.system",

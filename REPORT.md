@@ -292,7 +292,7 @@ therefore equals exact-match.
 | PPO clipped fraction, inner epoch 1 | ≈ 0 | 0.000 |
 | leakage assertions | pass | 22 / 22 pass |
 | no sequence over 128 bytes | pass | max 108 |
-| no shell or interpreter call on any string | none | 0 matches (20 source files + 12 notebook cells) |
+| no shell or interpreter call on any string | none | 0 matches (19 source files + 12 notebook cells) |
 
 The static audit (`clirl/safety_audit.py`) scans every source file and every notebook cell. It looks for
 `subprocess`, `os.system`, `os.popen`, `os.exec*`, bare `eval(`/`exec(`, `shell=True`, `pty`, `!` shell escapes and
